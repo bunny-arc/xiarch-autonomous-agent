@@ -17,5 +17,5 @@ The agent implements a continuous **Perceive → Reason → Act → Observe** st
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/bunny-arc/xiarch-autonomous-agent.git
    cd xiarch-autonomous-agent

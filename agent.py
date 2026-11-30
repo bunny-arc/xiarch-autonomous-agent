@@ -22,7 +22,7 @@ class AgentState(TypedDict):
 
 
 def build_agent():
-    llm = ChatGoogleGenerativeAI(model="gemini-3.8-flash-lite-lite-lite-lite", temperature=0.2, max_retries=1)
+    llm = ChatGoogleGenerativeAI(model="gemini-3.8-flash", temperature=0.2, max_retries=1)
     llm_with_tools = llm.bind_tools(ALL_TOOLS)
 
     def reasoner(state: AgentState):
